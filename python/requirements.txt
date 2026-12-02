@@ -1,0 +1,5 @@
+# Versiones con las que se ha comprobado todo el código del libro (diciembre de 2026)
+qiskit==2.6.2
+qiskit-aer==0.18.4
+qiskit-ibm-runtime==0.52.1
+matplotlib==3.11.2
