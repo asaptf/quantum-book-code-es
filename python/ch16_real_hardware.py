@@ -84,10 +84,13 @@ def load_hardware() -> dict | None:
               "(para ejecutar en hardware: --hardware)\n")
         return None
     hw = json.loads(DATA.read_text())
+    # Se cambió N (ejercicio al final del capítulo): el experimento antiguo no encaja
+    if any(len(next(iter(c))) != qc.num_qubits for c, qc in zip(hw["counts"], CIRCUITS)):
+        print("data/ch16_hardware.json se grabó con otra N: enseño solo los simuladores\n")
+        return None
     # El experimento guardado tiene que corresponder a los circuitos actuales; si no, la comparación no tiene sentido
     assert len(hw["counts"]) == len(CIRCUITS), "el archivo tiene otro conjunto de circuitos"
     assert all(sum(c.values()) == SHOTS for c in hw["counts"]), "el archivo tiene otro número de disparos"
-    assert all(len(next(iter(c))) == qc.num_qubits for c, qc in zip(hw["counts"], CIRCUITS))
     return hw
 
 

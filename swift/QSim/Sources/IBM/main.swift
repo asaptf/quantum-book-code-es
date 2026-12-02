@@ -20,6 +20,12 @@ if let i = args.firstIndex(of: "--job") {
     }
     existingJob = args[i + 1]
 }
+// Una errata como --dryrun no debe enviar el job al hardware sin avisar
+var rest = Array(args.dropFirst())
+if let i = rest.firstIndex(of: "--job") { rest.removeSubrange(i...i + 1) }
+if let unknown = rest.first(where: { $0 != "--dry-run" }) {
+    print("argumento desconocido: \(unknown)\nUso: swift run -c release IBM [--dry-run | --job ID]"); exit(1)
+}
 
 let env = ProcessInfo.processInfo.environment
 guard let apiKey = env["IQP_API_TOKEN"], let crn = env["IQP_INSTANCE_CRN"] else {

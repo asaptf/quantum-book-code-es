@@ -16,7 +16,7 @@ YEAR = 365 * 24 * 3600
 def human(seconds: float) -> str:
     for unit, size in [("años", YEAR), ("días", 86400), ("h", 3600), ("min", 60), ("s", 1)]:
         if seconds >= size:
-            return f"{seconds / size:,.1f} {unit}"
+            return f"{format(seconds / size, ',.1f').replace(',', ' ')} {unit}"
     return f"{seconds * 1000:.1f} ms"
 
 
@@ -27,4 +27,4 @@ for cores in (1, 10_000):
         steps = slowdown ** (d / (d - 1))          # solución de S^(1 − 1/d) = slowdown
         t = steps * CLASSICAL_STEP / cores
         name = {2: "cuadrática", 3: "cúbica", 4: "de cuarto grado"}[d]
-        print(f"{name:<18}{cores:>10,}        {human(t)}")
+        print(f"{name:<18}{format(cores, ',').replace(',', ' '):>10}        {human(t)}")

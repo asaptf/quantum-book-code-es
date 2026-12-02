@@ -114,5 +114,5 @@ print(f"regresión logística sobre (x, y):          acierto {acc_lin:.0%}, par�
 print(f"regresión logística sobre (x, y, x², y²):  acierto {acc_sq:.0%}, parámetros {len(w_sq)}")
 print(f"clasificador cuántico, 2 cúbits, {LAYERS} capas: acierto {acc_q:.0%}, "
       f"parámetros {len(theta)} (influyen en la respuesta {EFFECTIVE})")
-print(f"evaluaciones del circuito en el entrenamiento: {train_calls:,} ({train_batches:,} llamadas al Estimator, "
-      f"exactas, sin disparos);\n  en hardware, a ~1000 disparos por evaluación, serían {train_calls * 1000:,} disparos")
+print(f"evaluaciones del circuito en el entrenamiento: {format(train_calls, ',').replace(',', ' ')} ({format(train_batches, ',').replace(',', ' ')} llamadas al Estimator, "
+      f"exactas, sin disparos);\n  en hardware, a ~1000 disparos por evaluación, serían {format(train_calls * 1000, ',').replace(',', ' ')} disparos")

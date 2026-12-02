@@ -98,4 +98,4 @@ for lam in (2, 4, 10):
     d = 3
     while 0.1 / lam ** ((d + 1) / 2) > TARGET:
         d += 2
-    print(f"{lam:4}   {d:11}   {2 * d * d - 1:,}")
+    print(f"{lam:4}   {d:11}   {format(2 * d * d - 1, ',').replace(',', ' ')}")

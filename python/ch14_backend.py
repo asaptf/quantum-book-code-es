@@ -28,7 +28,7 @@ def stats(name):
 
 for name, label in [("sx", "√X de un cúbit"), ("cz", "CZ de dos cúbits"), ("measure", "medida")]:
     err, ns = stats(name)
-    print(f"{label:>16}: error {err:.2%}, duración {ns:,.0f} ns")
+    print(f"{label:>16}: error {err:.2%}, duración {format(ns, ',.0f').replace(',', ' ')} ns")
 
 # Pares de cúbits unidos por una CZ: solo hay conexión con los vecinos
 pairs = {tuple(sorted(q)) for q in target["cz"]}
@@ -36,6 +36,6 @@ print(f"pares con conexión directa: {len(pairs)} de {backend.num_qubits * (back
 
 # ¿Qué limita la profundidad del circuito: el tiempo de vida o los errores?
 cz_err, cz_ns = stats("cz")
-print(f"CZ que cabrían dentro de T2: ~{t2 * 1000 / cz_ns:,.0f}")
+print(f"CZ que cabrían dentro de T2: ~{format(t2 * 1000 / cz_ns, ',.0f').replace(',', ' ')}")
 for n in (10, 100, 300, 1000):
     print(f"  {n:>4} CZ seguidas sin un solo error: {(1 - cz_err) ** n:.1%}")
