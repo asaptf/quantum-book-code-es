@@ -13,6 +13,8 @@
 
 <p align="center"><a href="https://github.com/asaptf/quantum-book-code-ru">Русский</a> · <a href="https://github.com/asaptf/quantum-book-code-en">English</a> · <b>Español</b></p>
 
+<p align="center"><b>El libro en Amazon:</b> <a href="https://www.amazon.es/dp/B0HTKPNNJ3">Amazon.es</a> · <a href="https://www.amazon.com/dp/B0HTKPNNJ3">Amazon.com</a></p>
+
 Ejemplos del libro «No más rápido, sino distinto. Cómo funciona de verdad un ordenador
 cuántico y cuándo (no) lo necesitas». Es un libro para programadores que quieren entenderlo
 por su cuenta: cómo es por dentro una máquina que guarda un vector de números complejos y lo
@@ -21,8 +23,8 @@ ayuda de verdad y en cuáles no. Sin carrera de Física y sin misticismo: el có
 Qiskit se ejecuta en un portátil y después en un procesador cuántico de IBM de verdad. Al
 final hay un simulador cuántico propio, escrito desde cero en Swift.
 
-La edición en español del libro está en preparación; este es su código. Los comentarios y
-la salida de los programas están en español.
+Este es el código de la edición en español, disponible en [Amazon.es](https://www.amazon.es/dp/B0HTKPNNJ3)
+y [Amazon.com](https://www.amazon.com/dp/B0HTKPNNJ3). Los comentarios y la salida de los programas están en español.
 
 > Un ordenador cuántico no es un ordenador más rápido, es otro tipo de ordenador. Solo gana
 > cuando el problema tiene una estructura que permite que los caminos hacia las respuestas
