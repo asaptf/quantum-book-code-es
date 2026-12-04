@@ -15,6 +15,8 @@
 
 <p align="center"><b>El libro en Amazon:</b> <a href="https://www.amazon.es/dp/B0HTKPNNJ3">Amazon.es</a> · <a href="https://www.amazon.com/dp/B0HTKPNNJ3">Amazon.com</a></p>
 
+<p align="center"><b>Simulador en el navegador:</b> <a href="https://asaptf.github.io/quantum-visual-sim/?lang=es">circuitos cuánticos, amplitudes e interferencia</a> · <a href="https://github.com/asaptf/quantum-visual-sim">código fuente</a></p>
+
 Ejemplos del libro «No más rápido, sino distinto. Cómo funciona de verdad un ordenador
 cuántico y cuándo (no) lo necesitas». Es un libro para programadores que quieren entenderlo
 por su cuenta: cómo es por dentro una máquina que guarda un vector de números complejos y lo
@@ -30,6 +32,11 @@ y [Amazon.com](https://www.amazon.com/dp/B0HTKPNNJ3). Los comentarios y la salid
 > cuando el problema tiene una estructura que permite que los caminos hacia las respuestas
 > incorrectas se anulen entre sí. Problemas así hay pocos, y el libro enseña sin adornos
 > cuáles son.
+
+Si todavía no te apetece instalar Python, puedes recorrer paso a paso los ejemplos de los
+capítulos 1 y 5–10 en el [simulador del navegador](https://asaptf.github.io/quantum-visual-sim/?lang=es): cada amplitud se dibuja
+como una flecha y se ve cómo se anulan los caminos. Su código también es abierto:
+[quantum-visual-sim](https://github.com/asaptf/quantum-visual-sim).
 
 ## Primeros pasos: Python
 
